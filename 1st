@@ -1,0 +1,16 @@
+/* task#1  */
+
+package hw1_12341234;
+
+public class HW1_Print {
+    public static void main(String[] args){
+        System.out.println("<task#1>");
+        System.out.println("Hi Im gganddappia");
+        System.out.println("Im glad to take this class.");
+        System.out.println("It is my first time to learn JAVA");
+        System.out.println("I will show and prove. Watch me");
+
+    }
+
+
+}
